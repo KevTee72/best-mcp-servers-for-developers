@@ -256,3 +256,10 @@ Missing a server that belongs here? Read [CONTRIBUTING.md](CONTRIBUTING.md) and 
 The list and the code in this repo are released under the [MIT License](LICENSE). Every server listed keeps its own license, shown in the **Stack** column. Check it before you ship one inside a product.
 
 Not affiliated with Anthropic, the MCP project or any vendor listed. Star counts are a snapshot, not a ranking of quality.
+
+## Related repositories
+
+- [cool-public-apis](https://github.com/KevTee72/cool-public-apis): Cool public APIs you can call right now, free and mostly keyless, each with a live example link and a script that checks they still work.
+- [old-school-hacker-codes](https://github.com/KevTee72/old-school-hacker-codes): Old school hacker codes with sources: phreaking tones, modem AT commands, SysRq, Konami and Doom cheats, hexspeak, Jargon File.
+- [static-residential-proxies](https://github.com/KevTee72/static-residential-proxies): Static residential proxies for developers: verify a fixed ISP IP, pin identities to IPs, cap connections, export inventory by API.
+- [how-to-set-up-android-proxy-settings](https://github.com/KevTee72/how-to-set-up-android-proxy-settings): Android proxy settings for WiFi, APN, per app routing, emulator and ADB, with SOCKS5 setup, credential handling and fixes.
