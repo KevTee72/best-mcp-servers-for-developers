@@ -1,4 +1,4 @@
-snapshot: '2026-11-04'
+snapshot: 30 December, heading into 2027
 categories:
 - key: reference
   title: Reference servers
@@ -46,7 +46,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 91784
+  stars: 93303
   start: npx -y @modelcontextprotocol/server-filesystem <dir>
   pick_when: An agent needs read and write access limited to the folders you list
 - name: Git
@@ -57,7 +57,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 91784
+  stars: 93303
   start: uvx mcp-server-git
   pick_when: You want log, diff, blame and commit on a local repo without shell access
 - name: Fetch
@@ -68,7 +68,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 91784
+  stars: 93303
   start: uvx mcp-server-fetch
   pick_when: You need a page turned into clean markdown and nothing more
 - name: Memory
@@ -79,7 +79,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 91784
+  stars: 93303
   start: npx -y @modelcontextprotocol/server-memory
   pick_when: Facts about a project should survive between sessions as a small knowledge graph
 - name: Sequential Thinking
@@ -90,7 +90,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 91784
+  stars: 93303
   start: npx -y @modelcontextprotocol/server-sequential-thinking
   pick_when: A model rushes multi step problems and needs a scratchpad it can revise
 - name: GitHub MCP Server
@@ -100,7 +100,7 @@ servers:
   runs: local + remote
   language: Go
   license: MIT
-  stars: 34218
+  stars: 35645
   start: https://api.githubcopilot.com/mcp/
   pick_when: Issues, PRs, Actions runs and code search across GitHub, with toolsets you switch on one by one
 - name: GitMCP
@@ -110,7 +110,7 @@ servers:
   runs: remote
   language: TypeScript
   license: Apache-2.0
-  stars: 8504
+  stars: 8593
   start: https://gitmcp.io/OWNER/REPO
   pick_when: You want the docs and README of any public repo as context, with zero install
 - name: Serena
@@ -120,7 +120,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 31084
+  stars: 32631
   start: uv tool install -p 3.13 serena-agent
   pick_when: Large codebases where symbol level search and edits beat grepping whole files
 - name: Azure DevOps MCP
@@ -130,7 +130,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: MIT
-  stars: 2080
+  stars: 2128
   start: npx -y @azure-devops/mcp <org>
   pick_when: Work items, repos, pipelines and wikis live in Azure DevOps
 - name: Atlassian Rovo MCP
@@ -138,9 +138,9 @@ servers:
   category: code
   maintainer: official
   runs: remote
-  language: JavaScript
+  language: Python
   license: Apache-2.0
-  stars: 1145
+  stars: 1230
   start: https://mcp.atlassian.com/v1/mcp
   pick_when: Jira and Confluence in Atlassian Cloud, signed in with OAuth
 - name: MCP Atlassian
@@ -150,7 +150,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 6081
+  stars: 6258
   start: uvx mcp-atlassian
   pick_when: Your Jira or Confluence is Server or Data Center, which the cloud endpoint does not cover
 - name: Context7
@@ -160,7 +160,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: MIT
-  stars: 64176
+  stars: 67155
   start: https://mcp.context7.com/mcp
   pick_when: The model keeps calling functions that were renamed or removed in the library version you use
 - name: MarkItDown MCP
@@ -171,7 +171,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 193830
+  stars: 205498
   start: pip install markitdown-mcp
   pick_when: PDFs, Word files, slides and spreadsheets need to become markdown before the model reads them
 - name: Figma Context MCP
@@ -181,7 +181,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 16154
+  stars: 16516
   start: npx -y figma-developer-mcp --stdio
   pick_when: Turning a Figma frame into components, with layout and styles trimmed to what matters
 - name: Notion MCP
@@ -191,7 +191,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: MIT
-  stars: 4694
+  stars: 4764
   start: npx -y @notionhq/notion-mcp-server
   pick_when: Specs and runbooks live in Notion. Notion now steers people to its hosted endpoint, so try that first
 - name: Playwright MCP
@@ -201,7 +201,7 @@ servers:
   runs: local
   language: TypeScript
   license: Apache-2.0
-  stars: 39163
+  stars: 41671
   start: npx @playwright/mcp@latest
   pick_when: Clicking through a flow and writing tests from it, driven by accessibility snapshots instead of screenshots
 - name: Chrome DevTools MCP
@@ -210,8 +210,8 @@ servers:
   maintainer: official
   runs: local
   language: TypeScript
-  license: Apache-2.0
-  stars: 54769
+  license: BSD-3-Clause
+  stars: 65002
   start: npx -y chrome-devtools-mcp@latest
   pick_when: Debugging a slow or broken page with network logs, console output and performance traces
 - name: Chrome MCP Server
@@ -221,7 +221,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 12534
+  stars: 12594
   start: npm i -g mcp-chrome-bridge
   pick_when: The agent should work inside the Chrome profile you already have open, as an extension
 - name: Firecrawl MCP
@@ -231,7 +231,7 @@ servers:
   runs: local + remote
   language: JavaScript
   license: MIT
-  stars: 7761
+  stars: 8172
   start: npx -y firecrawl-mcp
   pick_when: Crawling a whole docs site or turning messy pages into structured output
 - name: Exa MCP
@@ -241,7 +241,7 @@ servers:
   runs: remote
   language: TypeScript
   license: MIT
-  stars: 5209
+  stars: 5387
   start: https://mcp.exa.ai/mcp
   pick_when: Semantic search for code examples, papers and company research
 - name: Brave Search MCP
@@ -251,7 +251,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 1558
+  stars: 1674
   start: npx -y @brave/brave-search-mcp-server
   pick_when: Plain web, news and image search from an independent index
 - name: Tavily MCP
@@ -261,7 +261,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: MIT
-  stars: 2476
+  stars: 2555
   start: https://mcp.tavily.com/mcp
   pick_when: Search plus extract, map and crawl behind one key, tuned for research agents
 - name: Apify MCP
@@ -271,7 +271,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: MIT
-  stars: 14682
+  stars: 23154
   start: https://mcp.apify.com
   pick_when: A ready made scraper already exists in the Apify Store for the site you need
 - name: MCP Toolbox for Databases
@@ -281,7 +281,7 @@ servers:
   runs: local
   language: Go
   license: Apache-2.0
-  stars: 16799
+  stars: 17387
   start: toolbox --prebuilt=postgres
   pick_when: You want SQL tools defined in a tools.yaml file across Postgres, MySQL, BigQuery, Spanner and more
 - name: Postgres MCP Pro
@@ -291,7 +291,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 3453
+  stars: 3566
   start: postgres-mcp --access-mode=restricted
   pick_when: Index tuning, EXPLAIN plans and health checks, not just running queries
 - name: Supabase MCP
@@ -301,7 +301,7 @@ servers:
   runs: remote
   language: TypeScript
   license: Apache-2.0
-  stars: 2991
+  stars: 3077
   start: https://mcp.supabase.com/mcp?read_only=true
   pick_when: A Supabase project, scoped to one project ref and read only
 - name: Neon MCP
@@ -311,7 +311,7 @@ servers:
   runs: remote
   language: TypeScript
   license: MIT
-  stars: 661
+  stars: 674
   start: https://mcp.neon.tech/mcp
   pick_when: Branch a Neon database, test a migration on the branch, then throw it away
 - name: MongoDB MCP
@@ -321,7 +321,7 @@ servers:
   runs: local
   language: TypeScript
   license: Apache-2.0
-  stars: 1156
+  stars: 1178
   start: npx -y mongodb-mcp-server@latest --readOnly
   pick_when: Querying collections and managing Atlas clusters from the editor
 - name: Redis MCP
@@ -331,7 +331,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 641
+  stars: 655
   start: uvx --from redis-mcp-server@latest redis-mcp-server
   pick_when: Inspecting keys, streams and vector indexes in Redis
 - name: Qdrant MCP
@@ -341,7 +341,7 @@ servers:
   runs: local
   language: Python
   license: Apache-2.0
-  stars: 1562
+  stars: 1593
   start: uvx mcp-server-qdrant
   pick_when: A semantic memory the agent writes to with qdrant-store and reads with qdrant-find
 - name: MySQL MCP
@@ -351,7 +351,7 @@ servers:
   runs: local
   language: JavaScript
   license: MIT
-  stars: 2202
+  stars: 2249
   start: npx @benborla29/mcp-server-mysql
   pick_when: MySQL access that stays read only unless you opt in to writes per operation
 - name: AWS MCP Servers
@@ -361,7 +361,7 @@ servers:
   runs: local
   language: Python
   license: Apache-2.0
-  stars: 9876
+  stars: 10085
   start: uvx awslabs.<server-name>@latest
   pick_when: AWS docs, CDK, cost, and per service servers, each installed on its own
 - name: Azure MCP Server
@@ -372,7 +372,7 @@ servers:
   runs: local
   language: C#
   license: MIT
-  stars: 3830
+  stars: 3966
   start: npx -y @azure/mcp@latest server start
   pick_when: Storage, Cosmos DB, Key Vault, monitoring and more across Azure subscriptions
 - name: Cloudflare MCP Servers
@@ -382,7 +382,7 @@ servers:
   runs: remote
   language: TypeScript
   license: Apache-2.0
-  stars: 4443
+  stars: 4564
   start: https://docs.mcp.cloudflare.com/mcp
   pick_when: Workers, DNS analytics, logs and Radar, one hosted endpoint per product
 - name: Terraform MCP Server
@@ -392,7 +392,7 @@ servers:
   runs: local
   language: Go
   license: MPL-2.0
-  stars: 1556
+  stars: 1577
   start: docker run -i --rm hashicorp/terraform-mcp-server
   pick_when: Writing Terraform against current provider and module docs from the registry
 - name: Kubernetes MCP Server
@@ -402,7 +402,7 @@ servers:
   runs: local
   language: Go
   license: Apache-2.0
-  stars: 2221
+  stars: 2369
   start: npx -y kubernetes-mcp-server@latest
   pick_when: Talking to Kubernetes or OpenShift through the API directly, with no kubectl wrapper underneath. Set read_only in its config
 - name: Docker MCP Gateway
@@ -412,7 +412,7 @@ servers:
   runs: local
   language: Go
   license: MIT
-  stars: 1622
+  stars: 1673
   start: docker mcp gateway run
   pick_when: Running other MCP servers inside containers, managed from one catalog
 - name: Grafana MCP
@@ -422,7 +422,7 @@ servers:
   runs: local
   language: Go
   license: Apache-2.0
-  stars: 3639
+  stars: 3830
   start: docker run --rm -i grafana/mcp-grafana -t stdio
   pick_when: Searching dashboards and querying Prometheus and Loki during an incident
 - name: Sentry MCP
@@ -432,7 +432,7 @@ servers:
   runs: local + remote
   language: TypeScript
   license: Apache-2.0
-  stars: 954
+  stars: 1021
   start: https://mcp.sentry.dev/mcp
   pick_when: Pulling a stack trace and its context into the session where you fix the bug
 - name: Stripe MCP
@@ -440,9 +440,9 @@ servers:
   category: ops
   maintainer: official
   runs: remote
-  language: TypeScript
+  language: JavaScript
   license: MIT
-  stars: 2040
+  stars: 2178
   start: https://mcp.stripe.com
   pick_when: Building and testing a payments integration against Stripe's API and docs, with OAuth
 - name: Desktop Commander
@@ -452,7 +452,7 @@ servers:
   runs: local
   language: JavaScript
   license: MIT
-  stars: 10211
+  stars: 10734
   start: npx -y @wonderwhy-er/desktop-commander@latest
   pick_when: A chat client with no terminal needs one, plus file search and diff edits
 - name: Blender MCP
@@ -461,8 +461,8 @@ servers:
   maintainer: community
   runs: local
   language: Python
-  license: MIT
-  stars: 33269
+  license: GPL-3.0
+  stars: 42582
   start: uvx blender-mcp
   pick_when: Building and editing 3D scenes in Blender from prompts, via a Blender add on
 - name: Unity MCP
@@ -472,7 +472,7 @@ servers:
   runs: local
   language: C#
   license: MIT
-  stars: 15689
+  stars: 17208
   start: Unity Package Manager, add from git URL
   pick_when: Managing assets, scenes and scripts in the Unity Editor
 - name: Jupyter MCP Server
@@ -482,7 +482,7 @@ servers:
   runs: local
   language: Python
   license: BSD-3-Clause
-  stars: 1319
+  stars: 1354
   start: uvx jupyter-mcp-server@latest
   pick_when: Running and editing cells in a live JupyterLab notebook
 - name: n8n MCP
@@ -492,7 +492,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 23199
+  stars: 23483
   start: npx n8n-mcp
   pick_when: Designing n8n workflows with node docs and validation the model would otherwise guess at
 - name: Google Workspace MCP
@@ -502,7 +502,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 3477
+  stars: 3711
   start: uvx workspace-mcp
   pick_when: Gmail, Calendar, Drive, Docs and Sheets behind one OAuth 2.1 sign in
 - name: GhidraMCP
@@ -512,7 +512,7 @@ servers:
   runs: local
   language: Java
   license: Apache-2.0
-  stars: 11754
+  stars: 12433
   start: Ghidra plugin plus bridge_mcp_ghidra.py
   pick_when: Decompiling, renaming functions and listing imports in Ghidra
 - name: IDA Pro MCP
@@ -522,7 +522,7 @@ servers:
   runs: local
   language: Python
   license: MIT
-  stars: 13351
+  stars: 13901
   start: ida-pro-mcp --install
   pick_when: The same kind of workflow inside IDA Pro
 - name: MCP Inspector
@@ -532,7 +532,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 11225
+  stars: 11595
   start: npx @modelcontextprotocol/inspector
   pick_when: Calling a server's tools by hand in a web UI, CLI or TUI before any model touches it
 - name: FastMCP (Python)
@@ -542,7 +542,7 @@ servers:
   runs: local
   language: Python
   license: Apache-2.0
-  stars: 28302
+  stars: 29180
   start: uv add fastmcp
   pick_when: Writing a server in Python with a decorator per tool
 - name: FastMCP (TypeScript)
@@ -552,7 +552,7 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 3283
+  stars: 3295
   start: npm install fastmcp
   pick_when: The same idea for TypeScript, with sessions and auth built in
 - name: mcp-use
@@ -562,6 +562,6 @@ servers:
   runs: local
   language: TypeScript
   license: MIT
-  stars: 10845
+  stars: 11118
   start: npx create-mcp-use-app
   pick_when: A full stack framework for MCP servers and the apps that call them
